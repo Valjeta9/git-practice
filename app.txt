@@ -1,0 +1,12 @@
+Welcome to my application!
+
+This app is created to provide a simple and user-friendly experience.
+It is designed to help users complete tasks more easily and efficiently.
+
+Features of the app:
+- Easy to use
+- Clean interface
+- Fast performance
+- Useful functionality
+
+Thank you for using this app.
