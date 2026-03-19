@@ -18,6 +18,7 @@ Installation:
 
 Usage:
 Follow the instructions in the app to use its features.
+Make sure to provide the required inputs correctly to ensure the app functions as expected.
 
 Author:
 Valëjeta Isufi
